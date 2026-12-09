@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use SimpleZ3D in your research, please cite the paper below."
+type: software
+title: "SimpleZ3D"
+authors:
+  - family-names: Gao
+    given-names: Hui
+  - family-names: Zhao
+    given-names: Wenlong
+  - family-names: Zhong
+    given-names: Yuzhong
+  - family-names: Wang
+    given-names: Maoning
+  - family-names: Zhang
+    given-names: Jianwei
+repository-code: "https://github.com/ghui-coder/SimpleZ3D"
+url: "https://github.com/ghui-coder/SimpleZ3D"
+preferred-citation:
+  type: article
+  title: "SimpleZ3D: A simple framework for zero-shot 3D industrial anomaly detection"
+  authors:
+    - family-names: Gao
+      given-names: Hui
+    - family-names: Zhao
+      given-names: Wenlong
+    - family-names: Zhong
+      given-names: Yuzhong
+    - family-names: Wang
+      given-names: Maoning
+    - family-names: Zhang
+      given-names: Jianwei
+  journal: "Pattern Recognition"
+  volume: "180"
+  start: "114237"
+  year: 2026
+  doi: "10.1016/j.patcog.2026.114237"
+  url: "https://doi.org/10.1016/j.patcog.2026.114237"
