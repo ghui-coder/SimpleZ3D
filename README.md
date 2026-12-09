@@ -325,24 +325,6 @@ The entry points create the following output directory:
 For the 2D entry point, the directory uses `backbone_name1`. When enabled, `results.xlsx` contains per-category rows and a mean row. With `--vis true`, heatmaps are saved under category and defect subdirectories. Terminal metrics and Excel values are expressed as percentages; the internal metric functions return values on a 0-1 scale.
 
 <a name="faq"></a>
-## FAQ
-
-**A configuration file or local checkpoint cannot be found.**  
-Run from the project root, pass `--config configs/simplez3d_2d.yaml` or `--config configs/simplez3d_mm.yaml`, and update the local paths in the RGB-depth backbone loader.
-
-**Eyecandies reports `CandyCane/test` not found.**  
-Check that `--data_path` directly contains the category folders and that the prepared test layout matches the table above. A root path pointing to a differently organized download is insufficient.
-
-**The process stops at `computing metrics...` or exits with `-9`.**  
-Check host RAM and operating-system logs. Full-resolution pixel metrics allocate CPU work arrays, while image features may still be cached. A small extraction batch size does not bound total category-cache memory. `-9` indicates forced termination; the cause must be confirmed from system logs. Record any changes to resolution, reference subsets, or evaluation settings.
-
-**Can a single image be used as the entire reference pool?**  
-The method needs other test images as references. The current scorer uses `K = int(alpha * N)`; each evaluated subset must have at least one reference (`K >= 1`) and enough images to exclude the query itself.
-
-**Why do some messages or workbook titles still say MuSc?**  
-Some naming strings are inherited from the underlying implementation. The selected entry point and scoring code determine the executed pipeline.
-
-<a name="citation"></a>
 ## Citation
 
 If this work is useful for your research, please cite:
